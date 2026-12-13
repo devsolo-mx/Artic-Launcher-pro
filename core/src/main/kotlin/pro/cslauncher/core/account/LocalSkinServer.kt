@@ -33,7 +33,7 @@ import java.util.concurrent.TimeUnit
  * the CS Friends backend for other players' published skins (by name for guests, by offline UUID for profiles).
  *
  * Texture properties are signed with the key every CS launcher shares ([CsSkinKey]), so a profile signed here
- * verifies in a friend's game (CS Launcher X or CS Launcher Plus). When the player's skin is published, its URL is
+ * verifies in a friend's game (Artic Launcher or CS Launcher Plus). When the player's skin is published, its URL is
  * the public CS skin URL rather than 127.0.0.1, which would point at the friend's own phone.
  */
 class LocalSkinServer(
@@ -186,7 +186,7 @@ class LocalSkinServer(
 
     private fun metadata() = buildJsonObject {
         putJsonObject("meta") {
-            put("serverName", "CS Launcher X offline skins")
+            put("serverName", "Artic Launcher offline skins")
             put("implementationName", "cs-launcher-local-skins"); put("implementationVersion", "1")
             put("feature.non_email_login", true)
         }

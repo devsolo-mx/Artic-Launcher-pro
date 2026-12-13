@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — original implementation of the SDL3 C API subset Minecraft 26.3+ uses, for Android.
+ * Artic Launcher — original implementation of the SDL3 C API subset Minecraft 26.3+ uses, for Android.
  *
  * Minecraft 26.3 replaced GLFW with SDL3 (through LWJGL 3.4.3's org.lwjgl.sdl bindings). Upstream SDL3 cannot be used
  * inside the launcher: its Android port expects to own the Activity (SDLActivity) and binds to the app's ART VM, while
@@ -50,7 +50,7 @@ CS_EXPORT long long cs_sdl_unsupported(const char *name) {
     static const char *seen[64]; static int nseen = 0;
     int known = 0; for (int i = 0; i < nseen; i++) if (seen[i] == name) { known = 1; break; }
     if (!known) { if (nseen < 64) seen[nseen++] = name; LOGW("SDL3 bridge: %s is not supported on Android", name); }
-    SDL_SetError("%s is not supported by the CS Launcher X Android SDL3 bridge", name);
+    SDL_SetError("%s is not supported by the Artic Launcher Android SDL3 bridge", name);
     return 0;
 }
 
@@ -68,7 +68,7 @@ SDL_EXPORT void SDL_DelayNS(Uint64 ns) { struct timespec ts = { (time_t)(ns / 10
 SDL_EXPORT void SDL_DelayPrecise(Uint64 ns) { SDL_DelayNS(ns); }
 
 SDL_EXPORT int SDL_GetVersion(void) { return SDL_VERSIONNUM(SDL_MAJOR_VERSION, SDL_MINOR_VERSION, SDL_MICRO_VERSION); }
-SDL_EXPORT const char *SDL_GetRevision(void) { return "CS Launcher X SDL3 bridge (Android)"; }
+SDL_EXPORT const char *SDL_GetRevision(void) { return "Artic Launcher SDL3 bridge (Android)"; }
 SDL_EXPORT const char *SDL_GetPlatform(void) { return "Android"; }
 
 /* Hints and app metadata: stored so SDL_GetHint round-trips; none changes behaviour on Android. */

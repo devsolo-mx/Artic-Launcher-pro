@@ -1,4 +1,4 @@
--- CS Launcher X curated servers. Replace __ADMIN_HASH__ with a 64-character SHA-256 hex digest,
+-- Artic Launcher curated servers. Replace __ADMIN_HASH__ with a 64-character SHA-256 hex digest,
 -- NEVER the admin secret itself. Apply once to a project after verifying no csx_* name collisions.
 begin;
 create table public.csx_servers (

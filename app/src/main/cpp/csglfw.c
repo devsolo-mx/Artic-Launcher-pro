@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — original implementation of the GLFW 3.4 C API for Android.
+ * Artic Launcher — original implementation of the GLFW 3.4 C API for Android.
  * LWJGL 3 binds every GLFW entry point by name, so the complete public API is exported. Functions that have no
  * meaning on Android (gamma ramps, window icons, window positions, joysticks — controllers are handled by the
  * launcher's own input engine) behave exactly like GLFW does on a platform without that capability.

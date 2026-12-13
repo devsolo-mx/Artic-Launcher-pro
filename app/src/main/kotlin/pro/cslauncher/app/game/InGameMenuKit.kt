@@ -31,7 +31,7 @@ internal fun menuHandleSizeLabel(dp: Float): String = when (dp.toInt()) {
     else -> "${dp.toInt()} dp"
 }
 
-/** CS Launcher X mark used in both in-game menus (the Java game and the CS Engine). */
+/** Artic Launcher mark used in both in-game menus (the Java game and the CS Engine). */
 @Composable
 internal fun CsMenuLogo(size: Dp = 36.dp, modifier: Modifier = Modifier) {
     Box(
@@ -40,7 +40,7 @@ internal fun CsMenuLogo(size: Dp = 36.dp, modifier: Modifier = Modifier) {
     ) {
         Image(
             painterResource(R.drawable.cs_logo),
-            contentDescription = "CS Launcher X",
+            contentDescription = "Artic Launcher",
             modifier = Modifier.fillMaxSize().clip(CircleShape),
         )
     }

@@ -156,7 +156,7 @@ object ChatMedia {
     }
 
     /**
-     * Saves a received photo: Pictures/CS Launcher X through MediaStore on Android 10+; on older versions the app's own
+     * Saves a received photo: Pictures/Artic Launcher through MediaStore on Android 10+; on older versions the app's own
      * Pictures folder (no storage permission is requested). Returns where it went.
      */
     suspend fun save(ctx: Context, url: String): String = withContext(Dispatchers.IO) {
@@ -167,13 +167,13 @@ object ChatMedia {
         if (Build.VERSION.SDK_INT >= 29) {
             val v = ContentValues().apply {
                 put(MediaStore.Images.Media.DISPLAY_NAME, name); put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg")
-                put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/CS Launcher X")
+                put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/Artic Launcher")
             }
             val item = ctx.contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v) ?: throw IOException("The gallery refused the picture")
             ctx.contentResolver.openOutputStream(item)?.use { it.write(bytes) } ?: throw IOException("The gallery refused the picture")
-            "Pictures/CS Launcher X"
+            "Pictures/Artic Launcher"
         } else {
-            val dir = File(ctx.getExternalFilesDir(Environment.DIRECTORY_PICTURES) ?: ctx.filesDir, "CS Launcher X").apply { mkdirs() }
+            val dir = File(ctx.getExternalFilesDir(Environment.DIRECTORY_PICTURES) ?: ctx.filesDir, "Artic Launcher").apply { mkdirs() }
             File(dir, name).writeBytes(bytes)
             dir.absolutePath
         }

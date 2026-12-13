@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — libcsvulkan.so: the Vulkan library LWJGL loads for Vulkan renderer mods on Android
+ * Artic Launcher — libcsvulkan.so: the Vulkan library LWJGL loads for Vulkan renderer mods on Android
  * (-Dorg.lwjgl.vulkan.libname). Every call goes to the system loader (libvulkan.so) unchanged, except the surface
  * capability queries:
  *

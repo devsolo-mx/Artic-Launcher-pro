@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — libcsvkdriver.so
+ * Artic Launcher — libcsvkdriver.so
  *
  *  1. Opens the Vulkan loader the game uses (cs_vk_open_loader):
  *       - "system": the platform loader libvulkan.so with the vendor driver,
@@ -132,7 +132,7 @@ static char *probe_json(int driver, const char *hookDir, const char *turnipDir) 
     if (!ci) { sb_kstr(&s, "error", "vkCreateInstance missing"); sb_raw(&s, "}"); return s.buf; }
 
     VkApplicationInfo app = { .sType = VK_STRUCTURE_TYPE_APPLICATION_INFO };
-    app.pApplicationName = "CS Launcher X Vulkan probe"; app.apiVersion = iv >= VK_API_VERSION_1_1 ? VK_API_VERSION_1_3 : VK_API_VERSION_1_0;
+    app.pApplicationName = "Artic Launcher Vulkan probe"; app.apiVersion = iv >= VK_API_VERSION_1_1 ? VK_API_VERSION_1_3 : VK_API_VERSION_1_0;
     VkInstanceCreateInfo ici = { .sType = VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO }; ici.pApplicationInfo = &app;
     VkInstance inst = VK_NULL_HANDLE;
     VkResult r = ci(&ici, NULL, &inst);

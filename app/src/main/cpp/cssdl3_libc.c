@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — SDL3 bridge: SDL's libc wrappers that Java code may call (Minecraft frees SDL-allocated arrays with
+ * Artic Launcher — SDL3 bridge: SDL's libc wrappers that Java code may call (Minecraft frees SDL-allocated arrays with
  * SDL_free). Kept apart from cssdl3.c because SDL_stdinc.h redefines several of these names as macros for libc.
  * Memory handed out by the bridge is always allocated with malloc, so SDL_free == free.
  */

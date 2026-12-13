@@ -92,7 +92,7 @@ fun AdvancedShortcutsScreen(vm: LauncherViewModel, onBack: () -> Unit) {
                     Text("Quick Settings - pull the shade down twice, tap Edit, drag CS Play, CS FPS Boost, CS Record, CS Friends or CS Stop Game onto the panel.",
                         color = p.textSecondary, fontSize = 10.sp, lineHeight = 14.sp)
                     Spacer(Modifier.height(4.dp))
-                    Text("Home screen - long-press the desktop, Widgets, CS Launcher X: nine sizes, from one Play button to a list of your instances.",
+                    Text("Home screen - long-press the desktop, Widgets, Artic Launcher: nine sizes, from one Play button to a list of your instances.",
                         color = p.textSecondary, fontSize = 10.sp, lineHeight = 14.sp)
                     Spacer(Modifier.height(4.dp))
                     Text("Launcher icon - long-press it for the shortcuts, and drag any one of them onto the home screen as a button.",

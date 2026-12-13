@@ -1,5 +1,5 @@
 /*
- * CS Launcher X — in-process Java VM launcher.
+ * Artic Launcher — in-process Java VM launcher.
  * The Android process (":game") hosts a second, full OpenJDK VM loaded from an imported runtime. This file
  *   - redirects stdout/stderr into the session log file and the launcher's log view,
  *   - starts the VM on a thread with a large stack (Minecraft's world generation recurses deeply),

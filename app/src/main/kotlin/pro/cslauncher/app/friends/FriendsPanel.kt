@@ -966,7 +966,7 @@ private fun AccountHeroPrompt(toast: (String) -> Unit) {
                 Spacer(Modifier.width(10.dp))
                 Column {
                     Text("CS Friends Account", color = p.text, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-                    Text("Free cloud account for CS Launcher X & CS Launcher Plus", color = p.textMuted, fontSize = 9.sp)
+                    Text("Free cloud account for Artic Launcher & CS Launcher Plus", color = p.textMuted, fontSize = 9.sp)
                 }
             }
             Spacer(Modifier.height(10.dp))
@@ -1081,7 +1081,7 @@ private fun AccountDialog(register: Boolean, toast: (String) -> Unit, onDismiss:
         GlassButton("Cancel", onDismiss)
         GlassButton(if (busy) "Please wait…" else if (register) "Create" else "Sign In", { submit() }, style = GlassStyle.PRIMARY, enabled = !busy)
     }) {
-        Text("Your account works seamlessly across CS Launcher X and CS Launcher Plus.", color = p.textMuted, fontSize = 10.sp)
+        Text("Your account works seamlessly across Artic Launcher and CS Launcher Plus.", color = p.textMuted, fontSize = 10.sp)
         Spacer(Modifier.height(8.dp))
         GlassTextField(user, { user = it.take(16) }, Modifier.fillMaxWidth(), placeholder = "Username (3-16 chars)", label = "Username", leadingIcon = "head")
         Spacer(Modifier.height(8.dp))

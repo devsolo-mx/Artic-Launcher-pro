@@ -67,7 +67,7 @@ object FriendsLaunch {
             val tmp = File(gameDir, "$fileName.part")
             tmp.outputStream().use { icon.compress(Bitmap.CompressFormat.PNG, 100, it) }
             if (!tmp.renameTo(out)) { out.delete(); tmp.renameTo(out) }
-            mark.writeText("written by CS Launcher X (World hosting → Server icon)\n")
+            mark.writeText("written by Artic Launcher (World hosting → Server icon)\n")
         } catch (e: Exception) { CsLog.w(TAG, "server icon: ${e.message}") }
     }
 

@@ -247,7 +247,7 @@ object CsEngineCommands {
 }
 
 /**
- * GLFW key codes (what CS Launcher X control layouts and the keyboard path use) to the engine's key names — the
+ * GLFW key codes (what Artic Launcher control layouts and the keyboard path use) to the engine's key names — the
  * names Minecraft itself writes to options.txt (`key.keyboard.*`).
  */
 object CsEngineKeys {

@@ -112,7 +112,7 @@ object GameBrandingManager {
             {
               "pack": {
                 "pack_format": $packFormat,
-                "description": "CS Launcher X Dynamic Game Appearance"
+                "description": "Artic Launcher Dynamic Game Appearance"
               }
             }
         """.trimIndent()

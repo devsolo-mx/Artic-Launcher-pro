@@ -1,8 +1,8 @@
-# Privacy Policy for CS Launcher X
+# Privacy Policy for Artic Launcher
 
 **Last updated: 25 November 2026**
 
-Craft Studio Team provides CS Launcher X, an Android launcher for Minecraft: Java Edition. This policy explains what information the launcher and its CS Friends and world-sharing features may use. Features can vary by version or be unavailable when a service is not configured.
+Craft Studio Team provides Artic Launcher, an Android launcher for Minecraft: Java Edition. This policy explains what information the launcher and its CS Friends and world-sharing features may use. Features can vary by version or be unavailable when a service is not configured.
 
 ## Information the launcher may use
 
@@ -69,4 +69,4 @@ We may update this policy as the launcher, services or legal requirements change
 
 For privacy questions or CS Friends data requests, visit the [Craft Studio support page](https://craftstudioteam.github.io/help/) and use the support contact listed there. Do not post passwords, session tokens or other sensitive information in public channels.
 
-Minecraft is a trademark of Mojang Synergies AB. CS Launcher X is not affiliated with Mojang or Microsoft.
+Minecraft is a trademark of Mojang Synergies AB. Artic Launcher is not affiliated with Mojang or Microsoft.

@@ -1033,7 +1033,7 @@ class LauncherViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    /** Saves a texture PNG to Downloads/CS Launcher X (Android 10+) or the app's download folder, returning where. */
+    /** Saves a texture PNG to Downloads/Artic Launcher (Android 10+) or the app's download folder, returning where. */
     suspend fun saveTexture(item: pro.cslauncher.core.content.SkinLibraryItem, png: ByteArray): Result<String> = withContext(Dispatchers.IO) {
         runCatching {
             val app = getApplication<Application>()
@@ -1042,11 +1042,11 @@ class LauncherViewModel(app: Application) : AndroidViewModel(app) {
                 val values = android.content.ContentValues().apply {
                     put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name)
                     put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "image/png")
-                    put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, android.os.Environment.DIRECTORY_DOWNLOADS + "/CS Launcher X")
+                    put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, android.os.Environment.DIRECTORY_DOWNLOADS + "/Artic Launcher")
                 }
                 val uri = app.contentResolver.insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, values) ?: error("Could not create the file")
                 app.contentResolver.openOutputStream(uri)?.use { it.write(png) } ?: error("Could not write the file")
-                "Saved to Downloads/CS Launcher X/$name"
+                "Saved to Downloads/Artic Launcher/$name"
             } else {
                 val dir = File(app.getExternalFilesDir(android.os.Environment.DIRECTORY_DOWNLOADS) ?: app.filesDir, "skins").apply { mkdirs() }
                 File(dir, name).writeBytes(png)
